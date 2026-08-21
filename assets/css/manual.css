@@ -1,0 +1,101 @@
+.manual-page .toc ol {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.manual-page .toc li {
+    margin: 6px 0;
+}
+
+.manual-body .card p,
+.manual-body .card li,
+.manual-body .card dd {
+    color: var(--muted);
+}
+
+.manual-body .card > h2 + p,
+.manual-body .card > h2 + ol,
+.manual-body .card > h2 + ul,
+.manual-body .card > h2 + dl {
+    margin-top: 4px;
+}
+
+.steps {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.steps li {
+    margin: 8px 0;
+}
+
+.interface-list {
+    margin: 0;
+}
+
+.interface-list dt {
+    margin-top: 14px;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.interface-list dt:first-child {
+    margin-top: 0;
+}
+
+.interface-list dd {
+    margin: 4px 0 0;
+}
+
+.faq-item {
+    border-top: 1px solid var(--line);
+}
+
+.faq-item:first-child {
+    border-top: 0;
+}
+
+.faq-item h3 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.faq-question {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    text-align: left;
+    background: transparent;
+    border: 0;
+    padding: 14px 0;
+    font: inherit;
+    font-weight: 700;
+    color: var(--ink);
+    cursor: pointer;
+}
+
+.faq-question::after {
+    content: "+";
+    font-size: 1.2rem;
+    color: var(--brand);
+}
+
+.faq-question[aria-expanded="true"]::after {
+    content: "−";
+}
+
+.faq-answer {
+    padding: 0 0 14px;
+}
+
+.faq-answer p {
+    margin: 0;
+}
+
+@media (max-width: 640px) {
+    .toc {
+        padding: 16px;
+    }
+}

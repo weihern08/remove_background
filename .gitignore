@@ -1,0 +1,13 @@
+config.local.php
+.env
+.env.*
+Thumbs.db
+desktop.ini
+
+uploads/*
+!uploads/.htaccess
+!uploads/.gitkeep
+
+outputs/*
+!outputs/.htaccess
+!outputs/.gitkeep
